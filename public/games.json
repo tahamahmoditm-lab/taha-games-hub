@@ -33,5 +33,12 @@
     "url": "https://snowy-butterfly-437d.tahattt.workers.dev/",
     "icon": "🐍",
     "accent": "#8df2a1"
+  },
+  {
+    "id": "3d-mobile-endless-runner",
+    "title": "3D Mobile Endless Runner",
+    "url": "https://3d-mobile-endless-runner.pages.dev/",
+    "icon": "🏃",
+    "accent": "#ffb86b"
   }
 ]
