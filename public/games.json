@@ -1,0 +1,37 @@
+[
+  {
+    "id": "strikeline-2",
+    "title": "STRIKELINE 2",
+    "url": "https://tahagametm.tahaziro.workers.dev/",
+    "icon": "🎯",
+    "accent": "#ff9a57"
+  },
+  {
+    "id": "cs2-mobile",
+    "title": "CS2 Mobile Battlefield",
+    "url": "https://tahagame.tahaziro.workers.dev/",
+    "icon": "⚔️",
+    "accent": "#78c7ff"
+  },
+  {
+    "id": "taha-chess",
+    "title": "Taha Chess",
+    "url": "https://taha-chess.tahattt.workers.dev/",
+    "icon": "♞",
+    "accent": "#d5b6ff"
+  },
+  {
+    "id": "balloon-battle",
+    "title": "Balloon Battle",
+    "url": "https://red-silence-e950.tahattt.workers.dev/",
+    "icon": "🎈",
+    "accent": "#ff77a8"
+  },
+  {
+    "id": "green-snake",
+    "title": "Green Snake",
+    "url": "https://snowy-butterfly-437d.tahattt.workers.dev/",
+    "icon": "🐍",
+    "accent": "#8df2a1"
+  }
+]
