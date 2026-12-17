@@ -16,28 +16,28 @@
   {
     "id": "taha-chess",
     "title": "Taha Chess",
-    "url": "https://taha-chess.tahattt.workers.dev/",
+    "url": "https://taha-chess.taha-game.workers.dev/",
     "icon": "♞",
     "accent": "#d5b6ff"
   },
   {
     "id": "balloon-battle",
     "title": "Balloon Battle",
-    "url": "https://red-silence-e950.tahattt.workers.dev/",
+    "url": "https://red-silence-e950.taha-game.workers.dev/",
     "icon": "🎈",
     "accent": "#ff77a8"
   },
   {
     "id": "green-snake",
     "title": "Green Snake",
-    "url": "https://snowy-butterfly-437d.tahattt.workers.dev/",
+    "url": "https://snowy-butterfly-437d.taha-game.workers.dev/",
     "icon": "🐍",
     "accent": "#8df2a1"
   },
   {
     "id": "3d-mobile-endless-runner",
     "title": "3D Mobile Endless Runner",
-    "url": "https://3d-mobile-endless-runner.pages.dev/",
+    "url": "https://3d-mobile-taha-runner.taha-game.workers.dev/",
     "icon": "🏃",
     "accent": "#ffb86b"
   }
